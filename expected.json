@@ -631,6 +631,84 @@
           "vulnerable": true
         }
       ]
+    },
+    "csproj-short": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "5.0.6",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "BouncyCastle.Cryptography",
+          "version": "2.3.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.IO.Pipelines",
+          "version": "4.5.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Snappier",
+          "version": "1.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    },
+    "central-short": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "5.0.5",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "BouncyCastle.Cryptography",
+          "version": "2.3.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.IO.Pipelines",
+          "version": "4.5.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Snappier",
+          "version": "1.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
     }
   }
 }

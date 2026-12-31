@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="Newtonsoft.Json" Version="5.0.5" />
+    <PackageVersion Include="BouncyCastle.Cryptography" Version="2.3" />
+    <PackageVersion Include="System.Text.Encodings.Web" Version="5.0" />
+    <PackageVersion Include="System.IO.Pipelines" Version="4.5" />
+    <PackageVersion Include="Snappier" Version="1.1" />
+  </ItemGroup>
+</Project>
