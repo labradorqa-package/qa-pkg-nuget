@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <NewtonsoftVersion>10.0.3</NewtonsoftVersion>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,395 @@
+{
+  "note": "폴더별로 나와야 하는 패키지. scope=dev 는 개발용이라 제외 설정이면 나오지 않는다. optional 은 나와도 되고 안 나와도 된다. vulnerable 은 OSV 에 취약점이 등록된 버전인지(2026-12-31 조회).",
+  "folders": {
+    "csproj-attribute": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "9.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "csproj-element": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "10.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "csproj-variable": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "10.0.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "build-props": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "10.0.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "fsproj": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "8.0.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "vbproj": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "8.0.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "central-package": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "11.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Dapper",
+          "version": "2.0.123",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ],
+      "optional": [
+        "log4net"
+      ]
+    },
+    "conditional": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "12.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Newtonsoft.Json",
+          "version": "8.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    },
+    "packages-config": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "11.0.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.Net.Http.Headers",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "4.5.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    },
+    "lock-file": {
+      "packages": [
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Newtonsoft.Json",
+          "version": "12.0.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Microsoft.Extensions.Primitives",
+          "version": "2.1.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.Net.Http.Headers",
+          "version": "2.1.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Buffers",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Memory",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Runtime.CompilerServices.Unsafe",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    },
+    "assets-json": {
+      "packages": [
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.Extensions.Primitives",
+          "version": "2.1.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.Net.Http.Headers",
+          "version": "2.1.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Newtonsoft.Json",
+          "version": "12.0.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Buffers",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Memory",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Runtime.CompilerServices.Unsafe",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "4.5.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    }
+  }
+}

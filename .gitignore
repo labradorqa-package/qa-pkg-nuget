@@ -1,0 +1,5 @@
+bin/
+obj/
+!assets-json/obj/
+assets-json/obj/*
+!assets-json/obj/project.assets.json
