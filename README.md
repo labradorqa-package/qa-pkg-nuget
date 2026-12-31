@@ -17,8 +17,10 @@ NuGet 버전을 적는 방법별로 분석 결과가 맞는지 확인하는 시�
 | assets-json | 복원 결과 obj/project.assets.json | 12.0.2 |
 | fsproj | F# 프로젝트 | 8.0.3 |
 | vbproj | VB 프로젝트 | 8.0.2 |
+| slnx | 새 솔루션 형식 App.slnx | 6.0.8 |
+| no-solution | 솔루션 파일이 없음 | 7.0.1 |
 
-하위 패키지(System.Text.Encodings.Web 4.5.0 등)는 파일에 적혀 있는 packages-config, lock-file, assets-json 에서만 정답에 넣었습니다. 나머지는 파일에 적힌 것만 읽는 방식이라 직접 쓴 패키지만 정답입니다. central-package 의 log4net 은 목록에만 있고 쓰지 않는 패키지입니다.
+나머지 폴더에는 모두 App.sln 이 있습니다. 하위 패키지(System.Text.Encodings.Web 4.5.0 등)는 파일에 적혀 있는 packages-config, lock-file, assets-json 에서만 정답에 넣었습니다. 나머지는 파일에 적힌 것만 읽는 방식이라 직접 쓴 패키지만 정답입니다. central-package 의 log4net 은 목록에만 있고 쓰지 않는 패키지입니다.
 
 전체 정답은 `expected.json` 에 있습니다.
 

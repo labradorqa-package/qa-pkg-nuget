@@ -218,6 +218,56 @@
         }
       ]
     },
+    "no-solution": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "7.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "slnx": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "6.0.8",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
     "packages-config": {
       "packages": [
         {
