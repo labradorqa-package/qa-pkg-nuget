@@ -1,0 +1,26 @@
+RESTRICTION: == net8.0
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Dapper (2.1.35)
+    Microsoft.AspNetCore.WebUtilities (2.1)
+      Microsoft.Net.Http.Headers (>= 2.1)
+      System.Text.Encodings.Web (>= 4.5)
+    Microsoft.Net.Http.Headers (11.0.1)
+    Newtonsoft.Json (6.0.5)
+    System.Buffers (4.6.1)
+    System.Memory (4.6.3)
+    System.Runtime.CompilerServices.Unsafe (6.1.2)
+    System.Text.Encodings.Web (11.0.1)
+      System.Buffers (>= 4.6.1)
+      System.Memory (>= 4.6.3)
+      System.Runtime.CompilerServices.Unsafe (>= 6.1.2)
+
+GROUP Test
+RESTRICTION: == net8.0
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Microsoft.NETCore.Platforms (7.0.4)
+    NETStandard.Library (2.0.3)
+      Microsoft.NETCore.Platforms (>= 1.1)
+    NUnit (3.13.1)
+      NETStandard.Library (>= 2.0)

@@ -440,6 +440,119 @@
           "vulnerable": true
         }
       ]
+    },
+    "paket-lock": {
+      "packages": [
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.Net.Http.Headers",
+          "version": "11.0.1",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Newtonsoft.Json",
+          "version": "6.0.5",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Buffers",
+          "version": "4.6.1",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Memory",
+          "version": "4.6.3",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Runtime.CompilerServices.Unsafe",
+          "version": "6.1.2",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "11.0.1",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.NETCore.Platforms",
+          "version": "7.0.4",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "NETStandard.Library",
+          "version": "2.0.3",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "NUnit",
+          "version": "3.13.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "paket-nolock": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "6.0.6",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Dapper",
+          "version": "2.1.35",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "Microsoft.AspNetCore.WebUtilities",
+          "version": "2.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "NUnit",
+          "version": "3.13.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
     }
   }
 }

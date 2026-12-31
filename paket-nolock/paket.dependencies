@@ -1,0 +1,12 @@
+source https://api.nuget.org/v3/index.json
+framework: net8.0
+
+nuget Newtonsoft.Json 6.0.6
+nuget Dapper 2.1.35
+nuget Microsoft.AspNetCore.WebUtilities 2.1.0
+
+group Test
+  source https://api.nuget.org/v3/index.json
+  framework: net8.0
+
+  nuget NUnit 3.13.1
