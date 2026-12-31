@@ -452,7 +452,7 @@
         },
         {
           "name": "Microsoft.AspNetCore.WebUtilities",
-          "version": "2.1",
+          "version": "2.1.0",
           "relation": "direct",
           "scope": "prod",
           "vulnerable": false
@@ -551,6 +551,84 @@
           "relation": "direct",
           "scope": "prod",
           "vulnerable": false
+        }
+      ]
+    },
+    "paket-lock-zero": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "5.0.8",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "BouncyCastle.Cryptography",
+          "version": "2.3.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.IO.Pipelines",
+          "version": "4.5.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Snappier",
+          "version": "1.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        }
+      ]
+    },
+    "paket-nolock-zero": {
+      "packages": [
+        {
+          "name": "Newtonsoft.Json",
+          "version": "5.0.7",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "BouncyCastle.Cryptography",
+          "version": "2.3.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.Text.Encodings.Web",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "System.IO.Pipelines",
+          "version": "4.5.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "Snappier",
+          "version": "1.1.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
         }
       ]
     }

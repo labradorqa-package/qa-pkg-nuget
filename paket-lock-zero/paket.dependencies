@@ -1,0 +1,8 @@
+source https://api.nuget.org/v3/index.json
+framework: net8.0
+
+nuget Newtonsoft.Json ~> 5.0.8
+nuget BouncyCastle.Cryptography ~> 2.3.0
+nuget System.Text.Encodings.Web ~> 5.0.0
+nuget System.IO.Pipelines ~> 4.5.0
+nuget Snappier ~> 1.1.0

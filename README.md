@@ -21,8 +21,12 @@ NuGet 버전을 적는 방법별로 분석 결과가 맞는지 확인하는 시�
 | no-solution | 솔루션 파일이 없음 | 7.0.1 |
 | paket-lock | Paket. paket.dependencies 는 범위, paket.lock 이 실제 버전 | 6.0.5 |
 | paket-nolock | Paket. paket.lock 없이 paket.dependencies 만 | 6.0.6 |
+| paket-lock-zero | Paket. 끝자리가 0 인 버전만 모음. paket.lock 에는 `2.3` 처럼 줄여 적힘 | 5.0.8 |
+| paket-nolock-zero | 위와 같은 버전을 paket.dependencies 에 `2.3.0` 으로 다 적음(비교용) | 5.0.7 |
 
-나머지 폴더에는 모두 App.sln 이 있습니다. 하위 패키지(System.Text.Encodings.Web 4.5.0 등)는 파일에 적혀 있는 packages-config, lock-file, assets-json 에서만 정답에 넣었습니다. 나머지는 파일에 적힌 것만 읽는 방식이라 직접 쓴 패키지만 정답입니다. central-package 의 log4net 은 목록에만 있고 쓰지 않는 패키지입니다. paket-lock 의 WebUtilities 는 Paket 이 2.1.0 을 2.1 로 줄여 적은 것이라 정답도 2.1 입니다.
+나머지 폴더에는 모두 App.sln 이 있습니다. 하위 패키지(System.Text.Encodings.Web 4.5.0 등)는 파일에 적혀 있는 packages-config, lock-file, assets-json 에서만 정답에 넣었습니다. 나머지는 파일에 적힌 것만 읽는 방식이라 직접 쓴 패키지만 정답입니다. central-package 의 log4net 은 목록에만 있고 쓰지 않는 패키지입니다. Paket 은 paket.lock 에 끝자리 0 을 빼고 적습니다(2.1.0 → 2.1). 실제로 설치되는 것은 2.1.0 이라 정답은 2.1.0 이고, tools/check.py 는 2.1 과 2.1.0 을 같은 버전으로 봅니다.
+
+paket-lock-zero 의 BouncyCastle.Cryptography 2.3.0, System.Text.Encodings.Web 5.0.0, System.IO.Pipelines 4.5.0 은 다음 패치 버전에서 취약점이 고쳐졌습니다. Snappier 1.1.0 은 CVE-2023-28638 만 1.1.1 에서 고쳐졌습니다. 버전이 하나라도 올라가면 취약점이 빠집니다.
 
 전체 정답은 `expected.json` 에 있습니다.
 

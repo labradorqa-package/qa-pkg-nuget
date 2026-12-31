@@ -7,6 +7,13 @@ import zipfile
 from pathlib import Path
 
 NO_DEV = '--no-dev' in sys.argv
+
+
+def full(v):
+    # Paket 은 2.1.0 을 2.1 로 줄여 적는다. NuGet 에서 둘은 같은 버전이다
+    return v + '.0' if v and v.count('.') == 1 and v.replace('.', '').isdigit() else v
+
+
 ROOT = Path(__file__).resolve().parent.parent
 src = Path(sys.argv[1])
 if src.suffix == '.zip':
@@ -26,7 +33,7 @@ for f in out['dependencies']:
         continue
     folder = actual.setdefault(f['file'].split('/')[0], {})
     for d in f.get('dependencies') or []:
-        k = (d['artifactId'].lower(), d.get('version'))
+        k = (d['artifactId'].lower(), full(d.get('version')))
         row = ('direct' if d['depth'] == 1 else 'transitive', 'dev' if d.get('scope') in ('dev', 'test') else 'prod')
         old = folder.get(k)
         # 여러 파일에서 나오면 직접, 운영용을 우선한다
@@ -35,7 +42,7 @@ for f in out['dependencies']:
 bad = 0
 for folder in sorted(set(expected) | set(actual)):
     spec = expected.get(folder, {})
-    want = {(p['name'].lower(), p['version']): p for p in spec.get('packages', []) if not (NO_DEV and p['scope'] == 'dev')}
+    want = {(p['name'].lower(), full(p['version'])): p for p in spec.get('packages', []) if not (NO_DEV and p['scope'] == 'dev')}
     have = {k: v for k, v in actual.get(folder, {}).items() if k[0] not in [o.lower() for o in spec.get('optional', [])]}
     diffs = [f'빠짐 {n}@{v}' for n, v in sorted(want.keys() - have.keys())]
     diffs += [f'더 나옴 {n}@{v}' for n, v in sorted(have.keys() - want.keys(), key=str)]
